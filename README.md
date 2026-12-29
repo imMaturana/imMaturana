@@ -5,7 +5,17 @@
 ```json
 {
   "fullname": "Gabriel Maturana", 
-  "some_stuff_i_know_a_bit": ["python", "golang", "javascript", "html", "css", "postgresql"],
+  "some_stuff_i_know_a_bit": [
+    "python",
+    "golang",
+    "elixir",
+    "c",
+    "csharp",
+    "javascript",
+    "html",
+    "css",
+    "postgresql"
+  ],
   "interests": [
     "open source",
     "linux",
